@@ -17,6 +17,26 @@ Tiffin Manager brings customer records, meal-absence tracking and payment follow
 
 > This repository contains the reusable application foundation. Individual customer deployments were adapted separately to match each operator's workflow; not every customer-specific change is necessarily represented in this repository.
 
+## App Screenshots
+
+The following screenshots show the main customer and billing workflows in the Android app.
+
+| Home screen | Add customer |
+|---|---|
+| ![Home screen](docs/screenshots/home-screen.webp.png) | ![Add customer](docs/screenshots/add-customer.webp.png) |
+
+| Customer list | Customer details |
+|---|---|
+| ![Customer list](docs/screenshots/customer-list.webp.png) | ![Customer details](docs/screenshots/customer-details.webp.png) |
+
+| Payment history | Billing details |
+|---|---|
+| ![Payment history](docs/screenshots/payment-history.webp.png) | ![Billing details](docs/screenshots/billing-details.webp.png) |
+
+| Backup and restore |
+|---|
+| ![Backup options](docs/screenshots/backup-options.webp.png) |
+
 ## Technology
 
 - Kotlin
