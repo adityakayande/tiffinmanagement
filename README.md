@@ -19,23 +19,26 @@ Tiffin Manager brings customer records, meal-absence tracking and payment follow
 
 ## App Screenshots
 
-The following screenshots show the main customer and billing workflows in the Android app.
+A look at the main customer and billing workflows.
 
-| Home screen | Add customer |
-|---|---|
-| ![Home screen](docs/screenshots/home-screen.webp.png) | ![Add customer](docs/screenshots/add-customer.webp.png) |
-
-| Customer list | Customer details |
-|---|---|
-| ![Customer list](docs/screenshots/customer-list.webp.png) | ![Customer details](docs/screenshots/customer-details.webp.png) |
-
-| Payment history | Billing details |
-|---|---|
-| ![Payment history](docs/screenshots/payment-history.webp.png) | ![Billing details](docs/screenshots/billing-details.webp.png) |
-
-| Backup and restore |
-|---|
-| ![Backup options](docs/screenshots/backup-options.webp.png) |
+<table>
+  <tr>
+    <td align="center"><strong>Home screen</strong><br><img src="docs/screenshots/home-screen.webp.png" width="220" alt="Home screen"></td>
+    <td align="center"><strong>Add customer</strong><br><img src="docs/screenshots/add-customer.webp.png" width="220" alt="Add customer"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Customer list</strong><br><img src="docs/screenshots/customer-list.webp.png" width="220" alt="Customer list"></td>
+    <td align="center"><strong>Customer details</strong><br><img src="docs/screenshots/customer-details.webp.png" width="220" alt="Customer details"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Payment history</strong><br><img src="docs/screenshots/payment-history.webp.png" width="220" alt="Payment history"></td>
+    <td align="center"><strong>Billing details</strong><br><img src="docs/screenshots/billing-details.webp.png" width="220" alt="Billing details"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Backup and restore</strong><br><img src="docs/screenshots/backup-options.webp.png" width="220" alt="Backup and restore"></td>
+    <td></td>
+  </tr>
+</table>
 
 ## Technology
 
